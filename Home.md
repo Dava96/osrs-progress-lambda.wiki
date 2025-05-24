@@ -5,6 +5,7 @@ Welcome to the osrs-progress-lambda wiki!
 https://github.com/Dava96/osrs-progress-lambda/wiki/Runelite-Setup
 
 ## Discord Setup
+https://github.com/Dava96/osrs-progress-lambda/wiki/Discord-Setup
 
 ## AWS Setup
 
